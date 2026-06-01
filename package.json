@@ -1,0 +1,11 @@
+{
+  "name": "pr11",
+  "main": "main.html",
+  "window": {
+    "width": 1000,
+    "height": 800
+  },
+  "devDependencies": {
+    "nw": "^0.112.0"
+  }
+}
